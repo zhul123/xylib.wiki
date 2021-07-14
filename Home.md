@@ -20,19 +20,19 @@ repositories {
 
 ## 初始化
 Application中注册，可异步，application 不能为空，meetingRoomId，meetingRoomName可为空，可在使用之前单独赋值。
-XyLinkUtil.getInstance().initXyLink(Application application, String meetingRoomId,String meetingRoomName)
+`XyLinkUtil.getInstance().initXyLink(Application application, String meetingRoomId,String meetingRoomName)`
 meetingRoomId 用于标识唯一用户，一般为长度 50 个字符以内的字母+纯数字组合 
 meetingRoomName 视频会议过程中的名字
 
 ## 使用方式
 1、调用加入会议页面
-XyLinkUtil.getInstance().gotoJoinMeetingActivity(Activity activity)
-XyLinkUtil.getInstance().gotoJoinMeetingActivity(Activity activity,boolean openVideo,boolean openAudio)
+`XyLinkUtil.getInstance().gotoJoinMeetingActivity(Activity activity)`
+`XyLinkUtil.getInstance().gotoJoinMeetingActivity(Activity activity,boolean openVideo,boolean openAudio)`
 openVideo 默认是否打开视频 true：打开 false：关闭 
 openAudio 默认是否打开语音 true：打开 false：关闭 
 
 2、调用拨号页面
-XyLinkUtil.getInstance().gotoCallActivity(Context context,String callNum,boolean openVideo,boolean openAudio)
+`XyLinkUtil.getInstance().gotoCallActivity(Context context,String callNum,boolean openVideo,boolean openAudio)`
 callNum 云会议室号码或终端号码
-openVideo 默认是否打开视频 true：打开 false：关闭 
+openVideo 默认是否打开视频 true：打开 false：关闭
 openAudio 默认是否打开语音 true：打开 false：关闭 
